@@ -1,4 +1,4 @@
-# ClearRate — Loan EMI Calculator (JavaScript)
+# ClearRate - Loan EMI Calculator (JavaScript)
 
 A responsive React + JavaScript loan EMI calculator. It estimates monthly EMI, total interest and total repayment from loan amount, annual interest rate and tenure.
 
